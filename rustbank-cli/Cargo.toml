@@ -4,3 +4,5 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+# This line tells Cargo to use your local `rustbank-core` crate
+rustbank-core = { path = "../rustbank-core" }

@@ -1,14 +1,30 @@
-pub fn add(left: u64, right: u64) -> u64 {
-    left + right
+// This defines the structure for a Wallet.
+pub struct Wallet {
+    pub balance: f64,
 }
 
-#[cfg(test)]
-mod tests {
-    use super::*;
+impl Wallet {
+    // Creates a new Wallet with a balance of 0.0.
+    pub fn new() -> Self {
+        Wallet { balance: 0.0 }
+    }
 
-    #[test]
-    fn it_works() {
-        let result = add(2, 2);
-        assert_eq!(result, 4);
+    // ... (the deposit and withdraw methods go here) ...
+    pub fn deposit(&mut self, amount: f64) {
+        if amount > 0.0 {
+            self.balance += amount;
+        }
+    }
+
+    pub fn withdraw(&mut self, amount: f64) -> Result<(), &'static str> {
+        if amount <= 0.0 {
+            return Err("Withdrawal amount must be positive.");
+        }
+        if self.balance >= amount {
+            self.balance -= amount;
+            Ok(())
+        } else {
+            Err("Insufficient funds.")
+        }
     }
 }

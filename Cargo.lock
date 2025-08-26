@@ -5,6 +5,9 @@ version = 4
 [[package]]
 name = "rustbank-cli"
 version = "0.1.0"
+dependencies = [
+ "rustbank-core",
+]
 
 [[package]]
 name = "rustbank-core"
