@@ -1,0 +1,57 @@
+# Rust build artifacts
+target/
+
+# Note: Cargo.lock should be committed for applications but ignored for libraries
+# Since rustbank-cli is an application, we keep Cargo.lock
+# If you create a library crate later, add its Cargo.lock to this ignore list
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Environment and configuration files
+.env
+.env.local
+.env.*.local
+
+# Database files (for future phases)
+*.db
+*.sqlite
+*.sqlite3
+
+# Keys and certificates (for future phases)
+*.pem
+*.key
+*.crt
+
+# Documentation build
+book/
+
+# Coverage reports
+tarpaulin-report.html
+lcov.info
+
+# Backup files
+*.bak
+*.backup
+
+# Lock files for other package managers
+package-lock.json
+yarn.lock
